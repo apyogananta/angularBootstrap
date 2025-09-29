@@ -8,5 +8,7 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angularBootstrap');
+  nama = "Alif Palguna Y";
+  nim = "212102447";
+  title = "Angular Bootstrap";
 }
